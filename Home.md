@@ -1,4 +1,4 @@
 Welcome to the JS_test wiki!
 ### Menu
 * [[JS test]]
-* [[clearfix]]
+* [[clearfix 方法]]
