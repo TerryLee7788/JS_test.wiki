@@ -1,4 +1,4 @@
-scss
+**scss**
 ```
 @mixin borderRound($radius: 5px){
   border-radius: $radius;
@@ -8,7 +8,7 @@ scss
   @include borderRound(10px);
 }
 ```
-css
+**css**
 ```
 .button{
   border-radius: 10px;
