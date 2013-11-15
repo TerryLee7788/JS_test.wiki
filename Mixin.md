@@ -4,7 +4,7 @@
 @mixin borderRound($radius: 5px){
   border-radius: $radius;
 }
-**透明背景**
+**rgba背景色**
 @mixin rgba-bg-color($color, $opacity) {
     background: rgba($color, $opacity);
 }
