@@ -30,6 +30,9 @@
   @include borderRound(10px);
   @include rgba-bg-color(black, 0.5);
 }
+.title{
+  @include clearfix;
+}
 ```
 **css**
 ```
@@ -38,5 +41,15 @@
   -moz-border-radius: 10px;
   -webkit-border-radius: 10px;
   background: rgba(0, 0, 0, 0.5);
+}
+.title:before, .title:after {
+  content: "";
+  display: block;
+}
+.title:after {
+  clear: both;
+}
+.title {
+  zoom: 1;
 }
 ```
