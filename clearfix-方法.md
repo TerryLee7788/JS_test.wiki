@@ -1,5 +1,4 @@
 萬用方法<br>
-`.clearfix:after{ content:""; display:block; clear:both; }`<br>
-`.clearfix{ zoom:1 }`
+`.clearfix:after{ content:""; display:block; clear:both; }`
 
 IE6 也可正常運作
