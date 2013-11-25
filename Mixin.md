@@ -1,11 +1,32 @@
 **scss**
 ```
-/*圓角*/
+/*全部圓角*/
 @mixin borderRound($radius: 5px){
           border-radius: $radius;
      -moz-border-radius: $radius;
   -webkit-border-radius: $radius;
 }
+
+/*上左右圓角*/
+@mixin borderTopRound($radius: 5px){
+            border-top-left-radius:$radius;
+       -moz-border-top-left-radius:$radius;
+    -webkit-border-top-left-radius:$radius;
+            border-top-right-radius:$radius;
+       -moz-border-top-right-radius:$radius;
+    -webkit-border-top-right-radius:$radius;
+}
+
+/*下左右圓角*/
+@mixin borderBottomRound($radius: 5px){
+            border-bottom-left-radius:$radius;
+       -moz-border-bottom-left-radius:$radius;
+    -webkit-border-bottom-left-radius:$radius;
+            border-bottom-right-radius:$radius;
+       -moz-border-bottom-right-radius:$radius;
+    -webkit-border-bottom-right-radius:$radius;
+}
+
 /*rgba背景色*/
 @mixin rgba-bg-color($color, $opacity) {
     background: rgba($color, $opacity);
@@ -25,32 +46,7 @@
   }
 }
 
-/*border-radius*/
-@mixin borderRound($radius: 5px){
-            border-radius: $radius;
-       -moz-border-radius: $radius;
-    -webkit-border-radius: $radius;
-}
 
-/*border-top-left and border-top-right radius*/
-@mixin borderTopRound($radius: 5px){
-            border-top-left-radius:$radius;
-       -moz-border-top-left-radius:$radius;
-    -webkit-border-top-left-radius:$radius;
-            border-top-right-radius:$radius;
-       -moz-border-top-right-radius:$radius;
-    -webkit-border-top-right-radius:$radius;
-}
-
-/*border-bottom-left and border-bottom-right radius*/
-@mixin borderBottomRound($radius: 5px){
-            border-bottom-left-radius:$radius;
-       -moz-border-bottom-left-radius:$radius;
-    -webkit-border-bottom-left-radius:$radius;
-            border-bottom-right-radius:$radius;
-       -moz-border-bottom-right-radius:$radius;
-    -webkit-border-bottom-right-radius:$radius;
-}
 
 /*調用*/
 .button{
