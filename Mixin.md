@@ -24,12 +24,14 @@
     zoom:1;
   }
 }
+
 /*border-radius*/
 @mixin borderRound($radius: 5px){
             border-radius: $radius;
        -moz-border-radius: $radius;
     -webkit-border-radius: $radius;
 }
+
 /*border-top-left and border-top-right radius*/
 @mixin borderTopRound($radius: 5px){
             border-top-left-radius:$radius;
@@ -39,6 +41,7 @@
        -moz-border-top-right-radius:$radius;
     -webkit-border-top-right-radius:$radius;
 }
+
 /*border-bottom-left and border-bottom-right radius*/
 @mixin borderBottomRound($radius: 5px){
             border-bottom-left-radius:$radius;
