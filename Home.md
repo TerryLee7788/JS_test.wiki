@@ -2,7 +2,7 @@
 >
 * [[簡單獲取目標css的屬性方法]]
 * [[盡量getElementsByClassName之前...]]
-* [[$.ajsx]]
+* [[$.ajax]]
 
 # CSS
 >
