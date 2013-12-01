@@ -2,6 +2,7 @@
 >
 * [[簡單獲取目標css的屬性方法]]
 * [[盡量少用getElementsByClassName...]]
+* [[補充: 避免使用for in 的原因]] (Update: 12/1)
 * [[$.ajax]]
 
 # CSS
