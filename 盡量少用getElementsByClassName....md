@@ -2,7 +2,7 @@
 
 > 且ie到了9還不支援.
 
-所以改用 `querySelectorAll` 選取方式, 
+所以改用 `querySelectorAll('#terry')[0]` 選取方式, 
 
 更接近JQ且支援度高。
 
