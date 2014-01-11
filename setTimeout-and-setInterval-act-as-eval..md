@@ -4,6 +4,7 @@
     When given string arguments, setTimeout and setInterval act as eval. 
     The string argument form also should be avoided.
 
+**JS code**
 ```
 var obj = {};
 obj.a = 10;
