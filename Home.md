@@ -6,7 +6,7 @@
 * [[使用 delete 刪除物件的 "屬性" 及 "方法"]] (Update: 12/1)
 * [[$.ajax]]
 * [[setTimeout and setInterval act as eval.]]
-
+* [[JS 轉跳頁面 method]]
 # CSS
 >
 * [[clearfix 方法]]
