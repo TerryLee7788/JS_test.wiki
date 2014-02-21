@@ -7,6 +7,7 @@
 * [[$.ajax]]
 * [[setTimeout and setInterval act as eval.]]
 * [[JS 轉跳頁面 method]]
+
 # CSS
 >
 * [[clearfix 方法]]
