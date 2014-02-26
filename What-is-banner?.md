@@ -21,7 +21,7 @@ Banner === 廣告,
 >
 Depending on how it's used, a banner is either a graphic image that announces the name or identity of a site (and often is spread across the width of the Web page) or is an advertising image. Advertisers sometimes count banner "views," or the number of times a banner graphic image was downloaded over a period of time.
 
-結論就是...取決於你是怎麼運用這個Banner的~ 用在廣告上, 就叫做 廣告Banner~~ 用在其他地方就叫某某某Banner
+結論就是...取決於你是怎麼## 運用這個Banner的~ 用在廣告上, 就叫做 廣告Banner~~ 用在其他地方就叫某某某Banner
 
 所以~ 就是降!! 筆記一下~ 學習了!!! :)
 
