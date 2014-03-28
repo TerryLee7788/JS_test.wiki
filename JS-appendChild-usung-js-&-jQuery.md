@@ -8,7 +8,7 @@ for(var i=0; i < 11; i++){
    newDiv.innerHTML = 'hihi';
    toAdd.appendChild(newDiv);
 }
-document.appendChild(toAdd);  //組裝好後, 再一次加入DOM
+document.body.appendChild(toAdd);  //組裝好後, 再一次加入DOM
 ```
 
 Using jQuery...
