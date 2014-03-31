@@ -8,6 +8,7 @@
 * [[setTimeout and setInterval act as eval.]]
 * [[JS 轉跳頁面 method]]
 * [[JS appendChild usung js & jQuery]]
+* [[JS 封閉式模式寫法]]
 
 # CSS
 >
