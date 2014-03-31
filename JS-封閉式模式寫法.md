@@ -1,7 +1,7 @@
 ### 模式1
 - 寫在window onload 裡面
 ```
-window.addEventListener('load', function(){
+function initTerryTest(){
     var Terry = Terry || {};
     Terry.test = (function(){
         var input_tar = document.getElementById('txt1'),
@@ -19,7 +19,9 @@ window.addEventListener('load', function(){
         };
     })();
     Terry.test.init();
-}, false);
+}
+
+window.addEventListener('load', initTerryTest, false);
 
 ```
 
