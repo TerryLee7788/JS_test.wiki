@@ -19,5 +19,6 @@ Terry.test = (function(){
 })();
 
 window.addEventListener('load', Terry.test.init, false);
-
 ```
+
+P.S. JQ要傳JQ的參數
