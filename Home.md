@@ -2,8 +2,8 @@
 >
 * [[簡單獲取目標css的屬性方法]]
 * [[盡量少用getElementsByClassName...]]
-* [[補充: 避免使用for in 的原因]] (Update: 12/1)
-* [[使用 delete 刪除物件的 "屬性" 及 "方法"]] (Update: 12/1)
+* [[補充: 避免使用for in 的原因]]
+* [[使用 delete 刪除物件的 "屬性" 及 "方法"]]
 * [[$.ajax]]
 * [[setTimeout and setInterval act as eval.]]
 * [[JS 轉跳頁面 method]]
