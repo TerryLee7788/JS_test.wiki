@@ -9,6 +9,7 @@
 * [[JS 轉跳頁面 method]]
 * [[JS appendChild usung js & jQuery]]
 * [[JS 封閉式模式寫法]]
+* [[JS 獲取當前字串的最後一個字串並且刪除]]
 
 # CSS
 >
