@@ -10,6 +10,7 @@
 * [[JS appendChild usung js & jQuery]]
 * [[JS 封閉式模式寫法]]
 * [[JS 獲取字串的最後一個字串並且刪除]]
+* [[JS regexp]]
 
 # CSS
 >
