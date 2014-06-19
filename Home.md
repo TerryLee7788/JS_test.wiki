@@ -19,6 +19,7 @@
 * [[文字過長]]
 * [[backgrund-position一些筆記]]
 * [[取消選取的css]]
+* [[解決iPhone 轉向字體放大問題]]
 
 # Knowledge
 >
