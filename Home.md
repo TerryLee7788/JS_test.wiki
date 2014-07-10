@@ -12,7 +12,7 @@
 * [[JS 獲取字串的最後一個字串並且刪除]]
 * [[JS regexp]]
 * [[JS 阻止事件冒泡]]
-* [[JS 45 Useful Tips]]
+* [45 Useful JavaScript Tips, Tricks and Best Practices](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
 
 # CSS
 >
