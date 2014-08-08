@@ -26,6 +26,7 @@
 * [css animation beginners introduction](http://webdesign.tutsplus.com/tutorials/a-beginners-introduction-to-css-animation--cms-21068)
 * [css 垂直水平置中好方法](http://thephuse.com/demos/valign/) (如果會網頁寬度太窄, 造成換行就給他加上 CSS 不換行就可解決)
 * [[做手機頁面記得加上的meta]]
+* [[給IE 加入body class]]
 
 # Knowledge
 >
