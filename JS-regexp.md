@@ -1,5 +1,5 @@
-js 有2種風格
-1) JS 風格   => new RegExp('a','i');
+js 有2種風格<br>
+1) JS 風格   => new RegExp('a','i'); <br>
 2) perl 風格 => /a/i
 
 >js test function:
