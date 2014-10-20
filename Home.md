@@ -13,6 +13,7 @@
 * [[JS regexp]]
 * [[JS 阻止事件冒泡]]
 * [45 Useful JavaScript Tips, Tricks and Best Practices](http://flippinawesome.org/2013/12/23/45-useful-javascript-tips-tricks-and-best-practices/)
+* [[windows 安裝npm ]]
 
 # CSS
 >
