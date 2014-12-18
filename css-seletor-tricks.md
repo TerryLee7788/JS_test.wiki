@@ -1,5 +1,5 @@
 當頁面上面有類似的class name 的時候, 可是結尾有可能會不同.  
-例如: `class="button1", class="button2"`  
+例如: `class="button1"`, `class="button2"`  
 這時候我們要給它們樣式的話會造成麻煩,  
 原本我需要:
 ```
