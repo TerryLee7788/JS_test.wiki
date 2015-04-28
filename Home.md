@@ -19,13 +19,13 @@
 >
 * [[clearfix 方法]]
 * [[Compass]]
-* [[文字過長]]
+* [[文字過長]] (如果會網頁寬度太窄, 造成換行就給他加上 CSS 不換行就可解決)
 * [[backgrund-position一些筆記]]
 * [[取消選取的css]]
 * [[解決iPhone 轉向字體放大問題]]
 * [[css 基本圖形繪製]]
 * [css animation beginners introduction](http://webdesign.tutsplus.com/tutorials/a-beginners-introduction-to-css-animation--cms-21068)
-* [[css 垂直水平置中好方法]] (如果會網頁寬度太窄, 造成換行就給他加上 CSS 不換行就可解決)
+* [[css 垂直水平置中好方法]]
 * [[做手機頁面記得加上的meta]]
 * [[給IE9 以下 加入body class]]
 * [[css seletor tricks]]
