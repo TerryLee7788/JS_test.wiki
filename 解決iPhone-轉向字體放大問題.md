@@ -1,6 +1,6 @@
 請在head 加上
 ```
-<meta name="viewport" content="width=max-device-width, width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, " />
+<meta name="viewport" content="width=max-device-width, width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
 ```
 然後再css 裡面加上
 ```
