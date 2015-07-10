@@ -25,7 +25,7 @@
 }
 ```
 
-> ##Questions:
+##Questions:
 
 - What is `dependencies`?
 
@@ -56,4 +56,25 @@ dependencies: {
 
 但是這兩者的用途差別在於
 
-(待補完...)
+`devDependencies` 這個主要是拿來放 在開發中所使用的 tasks, 
+
+但是因為如果只跑 `npm install` 的話 
+
+`dependencies` 跟 `devDependencies` 所包含的tasks 都會被下載到你的project 跟目錄裡面
+
+如果你不想下載專案正在開發中的測試tasks 記得加個 flag `--producation`,
+
+`command line` 執行 'npm install --producation'
+
+'devDependencies' 所指定的tasks 就不會被安裝到你的node.js project 的根目錄裡面。
+
+
+## Reference doc
+
+### npmjs.com 文件
+- [Install a package](https://docs.npmjs.com/cli/install)
+
+### stackoverflow 參考:
+
+- [What does -save-dev mean in npm install ...](http://stackoverflow.com/questions/19223051/grunt-js-what-does-save-dev-mean-in-npm-install-grunt-save-dev/19223182#19223182)
+- [What's the difference between dependencies, devDependencies ...](http://stackoverflow.com/questions/18875674/whats-the-difference-between-dependencies-devdependencies-and-peerdependencies)
