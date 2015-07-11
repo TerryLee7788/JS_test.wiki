@@ -30,6 +30,10 @@
 * [[給IE9 以下 加入body class]]
 * [[css seletor tricks]]
 
+# Git
+>
+* [[解決 `git clone` 或著是 `git pull` 檔案內的中文註解出現亂碼問題]]
+
 # Knowledge
 >
 * [[What is banner?]]
