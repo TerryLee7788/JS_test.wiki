@@ -51,7 +51,7 @@ http://localhost:3000/about?test=1#history
 
 `Query String` 是以問號(`?`) 開始, 且 `(名稱/值)`配對是以 `&` 分隔
 
-`(名稱/值) 都應該要是 **URL編碼**, Javascript 提供一種內建的功能可以做這件事情 **encodeURIComponent**
+`(名稱/值)` 都應該要是 **URL編碼**, Javascript 提供一種內建的功能可以做這件事情 **encodeURIComponent**
 
 例如空格應該要以加號 (`+`) 來取代... etc
 
