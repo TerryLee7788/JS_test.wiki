@@ -1,6 +1,6 @@
-`npm` 每當你安裝一次的時候他就會cache 住你的package 了,
+`npm` 每當你安裝一次的時候他就會`cache` 你的`package` 了,
 
-所以當你又重新跑了一次 npm install `package` 的時候,
+所以當你又重新跑了一次 `npm install [[package]] ` 的時候,
 
 它其實並不會真正的安裝
 
