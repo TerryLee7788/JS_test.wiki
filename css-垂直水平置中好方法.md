@@ -25,4 +25,7 @@
 }
 ```
 
-如果遇到外面的.data-img 會有動態變動的狀況時, 等高度確定了之後再用javascript 動態加入一個class name 即可.
+(?) 如果遇到外面的.data-img 會有動態變動的狀況時, 等高度確定了之後再用javascript 動態加入一個class name 即可.
+
+### Reference doc:
+- https://css-tricks.com/centering-in-the-unknown/
